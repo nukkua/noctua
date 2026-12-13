@@ -11,13 +11,13 @@
 5. `Debug` derive: https://doc.rust-lang.org/std/fmt/trait.Debug.html
 
 ## Tasks
-- [ ] In `main.rs`, define `struct Track` with fields `path`, `title`, `artist`, `album` and `duration_ms`. Choose the types yourself.
-- [ ] Define `enum Mode` with variants `Normal`, `Search`, `Command`.
-- [ ] Derive `Debug` on both. Build one `Track` by hand (use a song from your Day 1 `ffprobe` output) and print it with `{:?}` and `{:#?}`.
-- [ ] Write a method on `Track` (inside `impl Track`) that returns the duration as `"m:ss"`, e.g. `3:07`.
-- [ ] Write a function that takes a `Mode` and returns the text for the status line (`"NORMAL"`, `"SEARCH"`, `"COMMAND"`). Use `match`.
-- [ ] Write a function that takes a `Track` and prints it. Call it twice with the same track. Read the compiler error. Fix it two different ways.
-- [ ] Rustlings: `move_semantics`, `structs`, `enums`.
+- [x] In `main.rs`, define `struct Track` with fields `path`, `title`, `artist`, `album` and `duration_ms`. Choose the types yourself.
+- [x] Define `enum Mode` with variants `Normal`, `Search`, `Command`.
+- [x] Derive `Debug` on both. Build one `Track` by hand (use a song from your Day 1 `ffprobe` output) and print it with `{:?}` and `{:#?}`.
+- [x] Write a method on `Track` (inside `impl Track`) that returns the duration as "m:ss"`, e.g. `3:07`.
+- [x] Write a function that takes a `Mode` and returns the text for the status line (`"NORMAL"`, `"SEARCH"`, `"COMMAND"`). Use `match`.
+- [x] Write a function that takes a `Track` and prints it. Call it twice with the same track. Read the compiler error. Fix it two different ways.
+- [x] Rustlings: `move_semantics`, `structs`, `enums`.
 
 ## Guiding questions
 1. Why did you pick `String` (or `&str`) for `title`? What would break with the other one? And why might `path` want a different type than `String` (look at `std::path::PathBuf`)?
